@@ -1,0 +1,7 @@
+# Datos crudos descargados de SECOP II y Cuentas Claras.
+# Pueden contener datos personales (por ejemplo, cédulas de personas naturales),
+# así que nunca se suben a GitHub. Ver CLAUDE.md, regla 3.
+datos/crudos/
+
+# Archivos del sistema de macOS
+.DS_Store
